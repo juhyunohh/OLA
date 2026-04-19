@@ -1,4 +1,8 @@
 #!/usr/bin/env python3
+# Adapted from https://github.com/Cohere-Labs-Community/language-confusion
+# Original work by Kelly Marchisio, Wei-Yin Ko, Alexandre Bérard, Théo Dehaze, Sebastian Ruder
+# Licensed under the Apache License, Version 2.0
+# Modifications: added sentence-voting langid(), langid_single(), and script-based helpers
 import argparse
 import string
 import fasttext

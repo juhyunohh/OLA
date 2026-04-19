@@ -1,0 +1,7 @@
+This project includes code adapted from third-party sources:
+
+utils/compute_metrics.py
+  Original source: https://github.com/Cohere-Labs-Community/language-confusion
+  Authors: Kelly Marchisio, Wei-Yin Ko, Alexandre Bérard, Théo Dehaze, Sebastian Ruder
+  License: Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0)
+  Modifications: added sentence-voting langid(), langid_single(), and script-based helpers
