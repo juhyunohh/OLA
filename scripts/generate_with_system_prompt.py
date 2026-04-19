@@ -58,11 +58,8 @@ QUERY_GROUPS = {
 
 BACKEND_CONFIGS = {
     "gpt": {"default_model": "gpt-4o-mini", "description": "OpenAI GPT models"},
-    "gemini": {"default_model": "gemini-2.5-pro", "description": "Google Gemini models"},
     "qwen": {"default_model": "Qwen/Qwen2.5-32B-Instruct", "description": "Qwen models via vLLM"},
     "exaone": {"default_model": "LGAI-EXAONE/EXAONE-4.0.1-32B", "description": "EXAONE models via vLLM"},
-    "deepseek": {"default_model": "deepseek-ai/DeepSeek-R1-Distill-Qwen-32B", "description": "DeepSeek models via vLLM"},
-    "aya": {"default_model": "CohereLabs/aya-expanse-32b", "description": "Aya models via vLLM"},
     "qwq": {"default_model": "Qwen/QwQ-32B", "description": "Qwen QwQ models via vLLM"},
     "gemini3": {"default_model": "google/gemini-3-pro-preview", "description": "Google Gemini 3 Pro via OpenRouter"},
     "olmo": {"default_model": "allenai/OLMo-2-1124-32B-Instruct", "description": "OLMo models via vLLM"},
@@ -139,7 +136,7 @@ def build_output_path(args, model_configs: dict) -> str:
 def build_models(args, model_configs: dict):
     models = {}
     for be in args.backends:
-        if be in ("gpt", "gemini", "gemini3"):
+        if be in ("gpt", "gemini3"):
             models[be] = (None, None)
             continue
         args_dict = vars(args).copy()
