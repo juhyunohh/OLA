@@ -8,3 +8,5 @@ numpy
 google-genai
 transformers
 huggingface-hub
+matplotlib
+seaborn
