@@ -1,0 +1,12 @@
+pandas
+tqdm
+torch
+vllm
+openai
+fasttext-wheel
+numpy
+google-genai
+transformers
+huggingface-hub
+matplotlib
+seaborn
